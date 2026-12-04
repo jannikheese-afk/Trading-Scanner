@@ -431,10 +431,10 @@
   "LIN": [
    {
     "cat": "macd",
-    "dir": "bear",
-    "label": "MACD kreuzt nach unten",
-    "detail": "MACD unter Signallinie, über der Nulllinie",
-    "age": 2
+    "dir": "bull",
+    "label": "MACD kreuzt nach oben",
+    "detail": "MACD über Signallinie, über der Nulllinie",
+    "age": 0
    }
   ],
   "LITE": [
@@ -627,7 +627,7 @@
     "cat": "ma",
     "dir": "bull",
     "label": "Kurs über EMA 20",
-    "detail": "Schlusskurs kreuzt EMA 20 (168,97) nach oben",
+    "detail": "Schlusskurs kreuzt EMA 20 (168,13) nach oben",
     "age": 0
    }
   ],
